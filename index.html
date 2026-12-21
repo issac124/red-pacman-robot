@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>PAC-01 — 3D Screen Robot</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="scene-canvas"></canvas>
+
+      <div id="hud" class="hud">
+        <div class="hud-top">
+          <div class="badge">
+            <span id="badge-dot" class="dot"></span>
+            <span id="badge-label" class="label">BLINKY-01</span>
+            <span class="sub">3D Screen Ghost</span>
+          </div>
+          <div class="top-actions">
+            <button id="btn-stage" class="pill-btn" title="切換螢幕舞台模式">Stage: Folded</button>
+            <button id="btn-sound" class="pill-btn" title="開關音效">Sound: On</button>
+            <button id="btn-fullscreen" class="pill-btn" title="全螢幕 (F)">Fullscreen</button>
+            <button id="btn-hide-ui" class="pill-btn" title="隱藏介面 (H)">Hide UI</button>
+          </div>
+        </div>
+
+        <div class="hud-bottom">
+          <div class="hint">郁動滑鼠 / 手指，眼球會望住追蹤點 • 撳地板放 Pac-Dot • 撳佢會開心跳起</div>
+          <div class="action-bar">
+            <button id="btn-color" class="action-btn">顏色: 紅</button>
+            <button id="btn-pacman" class="action-btn">黃色食鬼獸</button>
+            <button id="btn-chomp" class="action-btn primary">Wave Boost!</button>
+            <button id="btn-feed" class="action-btn">Drop Pac-Dot</button>
+            <button id="btn-jump" class="action-btn">Happy Jump</button>
+            <button id="btn-spin" class="action-btn">Spin</button>
+          </div>
+        </div>
+      </div>
+
+      <button id="btn-show-ui" class="show-ui-fab hidden" title="顯示介面 (H)">UI</button>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
